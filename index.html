@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Samsung Galaxy S24 Ultra - Perfect Condition, 7,000,000 UZS">
+  <title>Samsung Galaxy S24 Ultra — Ideal Holat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <script defer src="./app.js"></script>
+
+</head>
+
+<body>
+
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">S24<span>Ultra</span></div>
+
+    <nav>
+      <div class="nav-links">
+        <a class="nav-link" href="#page1" data-i18n="nav_home">Bosh sahifa</a>
+        <a class="nav-link" href="#page2" data-i18n="nav_specs">Xususiyatlar</a>
+        <a class="nav-link" href="#page3" data-i18n="nav_why">Nima uchun</a>
+        <a class="nav-link" href="#page4" data-i18n="nav_buy">Xarid</a>
+      </div>
+
+      <div class="header-controls">
+        <div class="lang-switcher">
+          <button class="lang-btn active" onclick="setLang('uz')">UZ</button>
+          <button class="lang-btn" onclick="setLang('ru')">RU</button>
+          <button class="lang-btn" onclick="setLang('en')">EN</button>
+        </div>
+        <button class="theme-toggle" onclick="toggleTheme()" title="Toggle theme">🌙</button>
+        <div class="hamburger" onclick="toggleMobileNav()" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav">
+    <a class="nav-link" href="#page1" onclick="closeMobileNav()" data-i18n="nav_home">Bosh sahifa</a>
+    <a class="nav-link" href="#page2" onclick="closeMobileNav()" data-i18n="nav_specs">Xususiyatlar</a>
+    <a class="nav-link" href="#page3" onclick="closeMobileNav()" data-i18n="nav_why">Nima uchun</a>
+    <a class="nav-link" href="#page4" onclick="closeMobileNav()" data-i18n="nav_buy">Xarid</a>
+  </div>
+
+  <!-- PAGE INDICATORS -->
+  <div class="page-indicator">
+    <div class="page-dot active" onclick="scrollToPage('page1')" data-label="HOME"></div>
+    <div class="page-dot" onclick="scrollToPage('page2')" data-label="SPECS"></div>
+    <div class="page-dot" onclick="scrollToPage('page3')" data-label="WHY"></div>
+    <div class="page-dot" onclick="scrollToPage('page4')" data-label="BUY"></div>
+  </div>
+
+  <!-- ====================== PAGE 1: HERO ====================== -->
+  <section class="page" id="page1">
+    <div class="hero-ambient"></div>
+
+    <div style="text-align:center; margin-bottom:24px;">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span data-i18n="hero_badge">✦ Yangi · Ochilmagan · Ideal holat</span>
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1 class="hero-title">
+          Samsung<br>Galaxy
+          <span class="highlight">S24 Ultra</span>
+        </h1>
+        <p class="hero-subtitle" data-i18n="hero_sub">
+          Mutlaqo yangi, ochilmagan flagman smartfon. Chizilish yoki nuqson yo'q — zavod holatida. Bunday narxda bunday
+          telefon topilmaydi.
+        </p>
+        <div class="hero-price-block">
+          <span class="price-label" data-i18n="price_label">Narxi</span>
+          <span class="price-value">7 000 000</span>
+          <span class="price-currency" data-i18n="uzs">UZS</span>
+        </div>
+        <div class="hero-cta">
+          <a href="tel:+998919566665" class="btn btn-primary">
+            📞 <span data-i18n="call_now">Qo'ng'iroq</span>
+          </a>
+          <a href="https://t.me/+998919566665" target="_blank" class="btn btn-tg">
+            ✈️ Telegram
+          </a>
+          <a href="#page4" class="btn btn-outline">
+            <span data-i18n="buy_now">Xarid qilish</span> →
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-phone">
+        <div class="hero-phone-glow"></div>
+        <img src="./img/image.png" alt="Samsung Galaxy S24 Ultra"
+          onerror="this.style.display='none'; document.getElementById('phone-fallback').style.display='flex'">
+        <div id="phone-fallback"
+          style="display:none; width:300px; height:500px; background:linear-gradient(135deg, rgba(0,212,255,0.1), rgba(123,47,255,0.1)); border:1px solid rgba(0,212,255,0.3); border-radius:36px; flex-direction:column; align-items:center; justify-content:center; gap:16px;">
+          <div style="font-size:5rem;">📱</div>
+          <div
+            style="font-family:var(--font-h); font-size:1.2rem; font-weight:700; color:var(--neon); letter-spacing:2px;">
+            S24 ULTRA</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <div class="scroll-mouse"><span></span></div>
+      <span data-i18n="scroll">Pastga suring</span>
+    </div>
+  </section>
+
+  <!-- ====================== PAGE 2: SPECS & GALLERY ====================== -->
+  <section class="page" id="page2">
+    <div class="section-header reveal">
+      <div class="section-tag" data-i18n="specs_tag">Texnik xususiyatlar</div>
+      <h2 class="section-title" data-i18n="specs_title">Mukammal<br>Imkoniyatlar</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="specs-grid">
+      <div class="spec-card reveal reveal-delay-1">
+        <div class="spec-icon">📸</div>
+        <div class="spec-value">200MP</div>
+        <div class="spec-label" data-i18n="spec_cam_lbl">Kamera</div>
+        <div class="spec-desc" data-i18n="spec_cam_desc">Professional darajali foto va video. 100x kosmik zoom.</div>
+      </div>
+      <div class="spec-card reveal reveal-delay-2">
+        <div class="spec-icon">🖥️</div>
+        <div class="spec-value">6.8"</div>
+        <div class="spec-label" data-i18n="spec_screen_lbl">AMOLED 120Hz</div>
+        <div class="spec-desc" data-i18n="spec_screen_desc">Dynamic AMOLED 2X ekran — silliq va yorqin tasvir.</div>
+      </div>
+      <div class="spec-card reveal reveal-delay-3">
+        <div class="spec-icon">⚡</div>
+        <div class="spec-value">Gen 3</div>
+        <div class="spec-label" data-i18n="spec_cpu_lbl">Snapdragon 8</div>
+        <div class="spec-desc" data-i18n="spec_cpu_desc">Dunyoning eng kuchli mobil protsessori.</div>
+      </div>
+      <div class="spec-card reveal reveal-delay-4">
+        <div class="spec-icon">🔋</div>
+        <div class="spec-value">5000</div>
+        <div class="spec-label" data-i18n="spec_bat_lbl">mAh Batareya</div>
+        <div class="spec-desc" data-i18n="spec_bat_desc">Butun kun davomida quvvat — 45W tez quvvatlash.</div>
+      </div>
+      <div class="spec-card reveal reveal-delay-5">
+        <div class="spec-icon">✍️</div>
+        <div class="spec-value">S Pen</div>
+        <div class="spec-label" data-i18n="spec_spen_lbl">Ruchka</div>
+        <div class="spec-desc" data-i18n="spec_spen_desc">Integrated S Pen — yozish va chizish uchun ideal.</div>
+      </div>
+      <div class="spec-card reveal reveal-delay-1">
+        <div class="spec-icon">🛡️</div>
+        <div class="spec-value">IP68</div>
+        <div class="spec-label" data-i18n="spec_ip_lbl">Suv himoyasi</div>
+        <div class="spec-desc" data-i18n="spec_ip_desc">Suv va changdan to'liq himoya. 5G qo'llab-quvvatlash.</div>
+      </div>
+    </div>
+
+    <!-- GALLERY -->
+    <div class="section-header reveal" style="margin-top:80px;">
+      <div class="section-tag" data-i18n="gallery_tag">Galereya</div>
+      <h2 class="section-title" data-i18n="gallery_title">Telefon Rasmlari</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="gallery-container reveal">
+      <div class="gallery-track">
+        <div class="gallery-slide active">
+          <img src="./img/image copy 5.png" alt="S24 Ultra front & back">
+        </div>
+        <div class="gallery-slide">
+          <img src="./img/image copy.png" alt="S24 Ultra back">
+        </div>
+        <div class="gallery-slide">
+          <img src="./img/image copy 2.png" alt="S24 Ultra real photo">
+        </div>
+        <div class="gallery-slide">
+          <img src="./img/image copy 3.png" alt="S24 Ultra with box">
+        </div>
+        <div class="gallery-slide">
+          <img src="./img/image.png" alt="S24 Ultra box">
+        </div>
+      </div>
+      <button class="gallery-nav gallery-prev" onclick="galleryPrev()">‹</button>
+      <button class="gallery-nav gallery-next" onclick="galleryNext()">›</button>
+      <div class="gallery-dots" id="galleryDots"></div>
+    </div>
+  </section>
+
+  <!-- ====================== PAGE 3: WHY & URGENCY ====================== -->
+  <section class="page" id="page3">
+    <div class="section-header reveal">
+      <div class="section-tag" data-i18n="why_tag">Afzalliklari</div>
+      <h2 class="section-title" data-i18n="why_title">Nima Uchun<br>Aynan Shu?</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card reveal reveal-delay-1">
+        <div class="why-icon-wrap">✨</div>
+        <div class="why-text">
+          <h3 data-i18n="why1_t">Ideal holat</h3>
+          <p data-i18n="why1_d">Mutlaqo yangi, ochilmagan. Hech qanday chizilish yoki nuqson yo'q. Zavod plyonkasi
+            saqlanmagan.</p>
+        </div>
+      </div>
+      <div class="why-card reveal reveal-delay-2">
+        <div class="why-icon-wrap">📦</div>
+        <div class="why-text">
+          <h3 data-i18n="why2_t">To'liq komplekt</h3>
+          <p data-i18n="why2_d">Original quti, hujjatlar, kabel va barcha zavod aksessuarlari to'liq saqlanmagan.</p>
+        </div>
+      </div>
+      <div class="why-card reveal reveal-delay-3">
+        <div class="why-icon-wrap">💰</div>
+        <div class="why-text">
+          <h3 data-i18n="why3_t">Juda past narx</h3>
+          <p data-i18n="why3_d">Bozor narxidan ancha past. Tez sotish uchun maxsus narx belgilandi.</p>
+        </div>
+      </div>
+      <div class="why-card reveal reveal-delay-4">
+        <div class="why-icon-wrap">🚀</div>
+        <div class="why-text">
+          <h3 data-i18n="why4_t">Flagman ish faoliyati</h3>
+          <p data-i18n="why4_d">2024-yilning eng kuchli Android telefoni. Hamma dastur va o'yinlar mukammal ishlaydi.
+          </p>
+        </div>
+      </div>
+      <div class="why-card reveal reveal-delay-5">
+        <div class="why-icon-wrap">🤖</div>
+        <div class="why-text">
+          <h3 data-i18n="why5_t">Galaxy AI</h3>
+          <p data-i18n="why5_d">Sun'iy intellekt imkoniyatlari: tarjima, foto yaxshilash, aqlli yordamchi.</p>
+        </div>
+      </div>
+      <div class="why-card reveal reveal-delay-1">
+        <div class="why-icon-wrap">🔒</div>
+        <div class="why-text">
+          <h3 data-i18n="why6_t">Kafolat</h3>
+          <p data-i18n="why6_d">Yangi bo'lgani uchun Samsung rasmiy kafolati saqlangan.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- URGENCY -->
+    <div class="urgency-block reveal">
+      <div class="urgency-label" data-i18n="urgency_tag">⚠ Diqqat</div>
+      <h2 class="urgency-title" data-i18n="urgency_title">Shoshiling! Narx Juda Past Qo'yildi</h2>
+      <p class="urgency-desc" data-i18n="urgency_desc">
+        Bu narx <b>tez sotish uchun</b> maxsus belgilandi. Birinchi bo'lib yozgan yoki qo'ng'iroq qilgan kishi oladi.
+        Bunday narxda S24 Ultra bozorda yo'q.
+      </p>
+      <div class="countdown-wrap">
+        <div class="countdown-item">
+          <div class="countdown-num" id="cd-h">23</div>
+          <div class="countdown-lbl" data-i18n="cd_h">Soat</div>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-item">
+          <div class="countdown-num" id="cd-m">59</div>
+          <div class="countdown-lbl" data-i18n="cd_m">Daqiqa</div>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-item">
+          <div class="countdown-num" id="cd-s">47</div>
+          <div class="countdown-lbl" data-i18n="cd_s">Soniya</div>
+        </div>
+      </div>
+      <a href="tel:+998919566665" class="btn btn-primary" style="font-size:1rem; padding:16px 40px;">
+        📞 <span data-i18n="call_now">Hozir Qo'ng'iroq Qilish</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ====================== PAGE 4: PRICE & CONTACT ====================== -->
+  <section class="page" id="page4">
+    <div class="section-header reveal">
+      <div class="section-tag" data-i18n="price_tag">Narx va Aloqa</div>
+      <h2 class="section-title" data-i18n="price_page_title">Xarid Qilish</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="price-contact-grid">
+      <div class="price-card reveal reveal-delay-1">
+        <div class="price-model">SAMSUNG</div>
+        <div class="price-phone-name">Galaxy S24 Ultra<br>256GB / 12GB RAM</div>
+        <div class="price-tag">7 000 000</div>
+        <div class="price-unit" data-i18n="uzs">UZS — O'zbek so'mi</div>
+        <div class="price-perks">
+          <div class="price-perk">
+            <div class="perk-check">✓</div> <span data-i18n="perk1">Yangi, ochilmagan</span>
+          </div>
+          <div class="price-perk">
+            <div class="perk-check">✓</div> <span data-i18n="perk2">To'liq original komplekt</span>
+          </div>
+          <div class="price-perk">
+            <div class="perk-check">✓</div> <span data-i18n="perk3">Samsung kafolati</span>
+          </div>
+          <div class="price-perk">
+            <div class="perk-check">✓</div> <span data-i18n="perk4">200MP kamera · S Pen</span>
+          </div>
+          <div class="price-perk">
+            <div class="perk-check">✓</div> <span data-i18n="perk5">Tez yetkazib berish</span>
+          </div>
+        </div>
+        <a href="tel:+998919566665" class="btn btn-primary btn-call">
+          📞 <span data-i18n="buy_now">Hozir Xarid Qilish</span>
+        </a>
+      </div>
+
+      <div class="contact-card reveal reveal-delay-2">
+        <div class="contact-title" data-i18n="contact_title">Bog'laning</div>
+        <p class="contact-subtitle" data-i18n="contact_sub">Savollaringiz bormi? Istalgan usulda bog'laning — tez javob
+          beramiz!</p>
+        <div class="contact-number">
+          <span class="contact-number-icon">📱</span>
+          <span class="contact-number-num">+998 91 956 66 65</span>
+        </div>
+        <div class="contact-buttons">
+          <a href="tel:+998919566665" class="btn btn-call">
+            📞 <span data-i18n="call_now">Qo'ng'iroq</span>
+          </a>
+          <a href="https://t.me/+998919566665" target="_blank" class="btn btn-telegram">
+            ✈️ <span data-i18n="telegram">Telegram</span>
+          </a>
+          <a href="https://wa.me/998919566665" target="_blank" class="btn btn-whatsapp">
+            💬 <span data-i18n="whatsapp">WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">S24 ULTRA</div>
+    <div class="footer-text" data-i18n="footer_text">© 2025 · Samsung Galaxy S24 Ultra</div>
+    <div class="footer-contact">+998 91 956 66 65</div>
+  </footer>
+
+
+</body>
+
+</html>
